@@ -1,0 +1,141 @@
+"Build a fully dynamic, responsive, interactive, and space‑themed web application called Orbit, designed to help students develop healthier digital habits. All features must be fully functional, smoothly animated, and visually engaging. Use the following tech stack:
+
+⭐ TECH STACK (MANDATORY)
+React + Vite for fast, modern front-end development
+
+Tailwind CSS for responsive styling and cosmic UI
+
+Framer Motion for smooth animations and transitions
+
+react‑tsparticles for animated starfield backgrounds
+
+Recharts or react-chartjs-2 for dynamic dashboard graphs
+
+Zustand for lightweight real-time state management
+
+React Icons for UI elements
+
+Netlify-compatible build output
+
+⭐ APP REQUIREMENTS
+🌌 1. Fully Animated Space-Themed UI
+Background must use react‑tsparticles to simulate animated stars.
+
+Cosmic gradients, glowing UI, orbit rings, and interactive animations.
+
+UI should be clean, minimal, and mobile-responsive.
+
+🪐 2. Dynamic Planet System (Main Feature)
+Create a central animated planet that updates in real time based on user interactions:
+
+Changes brightness, color, size, and orbit animation based on:
+• Screen time
+• Healthy habits
+• Orbit Score
+
+Use Framer Motion for smooth transitions and effects.
+
+📱 3. Dynamic Screen-Time Tracking
+User inputs their screen time (or logs it daily).
+
+Based on value, planet changes state instantly.
+
+Use Zustand state store for real-time updates across components.
+
+Thresholds update UI color states (green → yellow → red).
+
+🌱 4. Healthy Habit Boosters (Fully Functional Buttons)
+Buttons must dynamically increase planet energy + score:
+
+Study Session
+
+Drink Water
+
+Walk / Movement Break
+
+Eye Break
+
+Sleep on Time
+
+Each button triggers:
+✔ Framer Motion animation (pulse, glow, spark effect)
+✔ Increases Orbit Score
+✔ Updates planet visuals
+✔ Updates habit streaks
+
+🚨 5. Distraction Alerts
+If screen time is too high:
+
+Show a gentle pop-up alert
+
+Use smooth fade-in/out animation
+
+Friendly, positive tone (not guilt-based)
+
+📊 6. Dynamic Orbit Score System
+Use a formula combining:
+
+Screen time
+
+Habit boosters
+
+Daily productivity
+
+Display using an animated circular progress bar.
+Score must update in real time.
+
+📈 7. Dynamic Dashboard
+Build a dashboard using Recharts or Chart.js with:
+
+Weekly average screen time graph
+
+Habit completion chart
+
+Orbit Score progression
+
+All graphs must animate smoothly
+
+🌌 8. Friend Circle (Mini-Galaxy)
+Add dynamic mock friends with their own planets
+
+Each planet shows:
+• Their score
+• Their planet condition
+
+“Send Boost” button → triggers animation on friend's planet
+
+Galaxy view should be scrollable and animated
+
+🧭 9. Navigation Bar
+Include working pages:
+
+Home (Main Planet)
+
+Boosters
+
+Dashboard
+
+Friends
+
+Settings
+All pages must use smooth React page transitions (Framer Motion).
+
+♿ 10. Accessibility Features
+Text size toggle
+
+High-contrast mode
+
+ARIA labels
+
+Keyboard navigation support
+
+🚀 11. Deployment Requirements
+Must build cleanly with Vite
+
+Output directory must be Netlify-ready
+
+Optimized bundle size
+
+Mobile-responsive
+
+The final app should feel like a living, interactive universe where the user’s daily habits directly shape their animated planet in real time. Build all components fully, with no placeholders, and make the entire experience polished and production-ready."
